@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Men's Wear</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">MEN'S <span>WEAR</span></div>
+
+  <div class="search">
+    <input type="text" id="searchBox" placeholder="Search for shirts, jeans, shoes...">
+    <button>🔍</button>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#productList">Products</a>
+    <a href="wishlist.html">♡ Wishlist</a>
+    <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+<a href="myorders.html">My Orders</a>
+<a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="hero-slider">
+
+  <!-- HERO SLIDER -->
+
+<section class="hero-slider">
+
+    <!-- Slide 1 -->
+    <div class="slide active">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Summer Collection">
+
+        <div class="overlay">
+            <h4>🔥 NEW ARRIVALS</h4>
+            <h1>SUMMER COLLECTION 2026</h1>
+            <p>Premium Men's Fashion at Best Prices</p>
+            <a href="#productList" class="shop-btn">SHOP NOW</a>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Limited Offer">
+
+        <div class="overlay">
+            <h4>💥 LIMITED OFFER</h4>
+            <h1>FLAT 50% OFF</h1>
+            <p>On Shirts, Jeans & Jackets</p>
+            <a href="#productList" class="shop-btn">SHOP NOW</a>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <img src="https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Luxury Fashion">
+
+        <div class="overlay">
+            <h4>👑 PREMIUM STYLE</h4>
+            <h1>LUXURY MEN'S FASHION</h1>
+            <p>Discover Trending Styles Every Season</p>
+            <a href="#productList" class="shop-btn">SHOP NOW</a>
+        </div>
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+</section>
+
+</section>
+
+<section class="features">
+  <div>🚚 <b>FREE SHIPPING</b><br>Above ₹999</div>
+  <div>🔄 <b>EASY RETURNS</b><br>Within 7 days</div>
+  <div>🔐 <b>SECURE PAYMENT</b><br>100% Safe</div>
+  <div>🎧 <b>24/7 SUPPORT</b><br>Always available</div>
+</section>
+
+<section class="categories">
+  <h2>Shop By Category</h2>
+  <div class="cat-row">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('T-Shirt')">T-Shirts</button>
+    <button onclick="filterProducts('Shirt')">Shirts</button>
+    <button onclick="filterProducts('Jeans')">Jeans</button>
+    <button onclick="filterProducts('Shoes')">Shoes</button>
+  </div>
+</section>
+
+<section class="products-section">
+  <h2>Featured Products</h2>
+  <div id="productList" class="products"></div>
+</section>
+
+<footer class="footer">
+  <h2>MEN'S WEAR</h2>
+  <p>Premium Fashion for Men</p>
+  <p>© 2026 Men's Wear. All Rights Reserved.</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

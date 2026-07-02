@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wishlist - Men's Wear</title>
+  <link rel="stylesheet" href="wishlist.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <span>🚚 FREE SHIPPING on orders above ₹999</span>
+  <span>🔥 Get 10% OFF — Code: NEW10</span>
+  <span>🔄 EASY RETURNS</span>
+</div>
+
+<header class="navbar">
+  <div class="logo">MEN'S <span>WEAR</span></div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart 🛒</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="wishlist-page">
+  <h1>My Wishlist ❤️</h1>
+  <p id="wishCount">0 items saved for later</p>
+
+  <div class="wishlist-layout">
+    <div id="wishlistItems" class="wishlist-items"></div>
+
+    <div class="summary">
+      <h2>Wishlist Summary</h2>
+      <p>Total Items: <span id="totalItems">0</span></p>
+      <p>Total Value: ₹<span id="totalValue">0</span></p>
+
+      <button onclick="addAllToCart()">Add All To Cart</button>
+      <button class="clear" onclick="clearWishlist()">Clear Wishlist</button>
+    </div>
+  </div>
+</section>
+
+<script src="wishlist.js"></script>
+
+</body>
+</html>

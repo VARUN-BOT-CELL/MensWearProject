@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Men's Wear</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <h2>MEN'S <span>WEAR</span></h2>
+    <p>Admin Panel</p>
+
+    <a href="admin.html" class="active">
+        📊 Dashboard
+    </a>
+
+    <a href="#productForm">
+        🛍 Products
+    </a>
+
+    <a href="orders.html">
+        📦 Orders
+    </a>
+
+    <a href="index.html">
+        🌐 Website
+    </a>
+
+    <button onclick="logout()">
+        🚪 Logout
+    </button>
+
+</div>
+
+
+<div class="main">
+
+    <div class="top">
+        <h1>Product Management</h1>
+        <p>Welcome, Admin</p>
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card" onclick="window.location.href='admin.html'">
+            📊 Dashboard
+        </div>
+
+        <div class="card" onclick="window.location.href='index.html'">
+            🌐 Go to Website
+        </div>
+
+        <div class="card" onclick="window.location.href='orders.html'">
+            📦 View Orders
+        </div>
+
+    </div>
+
+
+    <section class="box">
+
+        <h2>Add New Product</h2>
+
+        <form id="productForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Product Name"
+                required
+            >
+
+            <input
+                type="number"
+                id="price"
+                placeholder="Product Price"
+                required
+            >
+
+            <input
+                type="text"
+                id="image"
+                placeholder="Image URL"
+                required
+            >
+            <input type="number" id="stock" placeholder="Stock Quantity" required>
+
+            <button type="submit">
+                + Add Product
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <section class="box">
+
+        <h2>Added Products</h2>
+
+        <div id="productList" class="product-table">
+
+        </div>
+
+    </section>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>

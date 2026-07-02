@@ -1,0 +1,78 @@
+.orders-table{
+    width:100%;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.orders-table table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.orders-table th{
+    background:#0f172a;
+    color:white;
+    padding:18px;
+    text-align:left;
+}
+
+.orders-table td{
+    padding:18px;
+    border-bottom:1px solid #eee;
+}
+
+.orders-table tr:hover{
+    background:#f8fafc;
+}
+
+.pending{
+    background:#fff4d6;
+    color:#ff9800;
+    padding:8px 15px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.accepted{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:8px 15px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.delivered{
+    background:#dbeafe;
+    color:#2563eb;
+    padding:8px 15px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.accept-btn{
+    background:#16a34a;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.deliver-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.accept-btn:hover{
+    background:#15803d;
+}
+
+.deliver-btn:hover{
+    background:#1d4ed8;
+}

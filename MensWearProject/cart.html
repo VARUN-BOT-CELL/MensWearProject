@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart - Men's Wear</title>
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <span>🚚 FREE SHIPPING on orders above ₹999</span>
+  <span>🔥 Get 10% OFF — Code: NEW10</span>
+  <span>🔄 EASY RETURNS</span>
+</div>
+
+<header class="navbar">
+  <div class="logo">MEN'S <span>WEAR</span></div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="cart-page">
+  <h1>Your Shopping Cart</h1>
+
+  <div class="cart-layout">
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="summary">
+      <h2>Order Summary</h2>
+
+      <p>Subtotal: ₹<span id="subtotal">0</span></p>
+      <p>Discount: ₹<span id="discount">0</span></p>
+      <p>Shipping: <span class="free">FREE</span></p>
+
+      <hr>
+
+      <h3>Total: ₹<span id="total">0</span></h3>
+
+      <button onclick="window.location.href='checkout.html'">
+        Proceed to Checkout
+      </button>
+
+      <button class="continue" onclick="window.location.href='index.html'">
+        Continue Shopping
+      </button>
+    </div>
+  </div>
+</section>
+
+<script src="cart.js"></script>
+
+</body>
+</html>
