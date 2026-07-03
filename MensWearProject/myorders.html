@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<header class="orders-header">
+<header class="header">
   <h1>MEN'S <span>WEAR</span></h1>
   <nav>
     <a href="index.html">Home</a>
@@ -15,11 +15,18 @@
   </nav>
 </header>
 
-<section class="orders-page">
+<section class="page">
   <h2>My Orders</h2>
-  <p class="subtitle">Track your recent purchases and delivery status</p>
+  <p>Track your recent purchases and delivery status</p>
 
-  <div id="myOrdersList" class="orders-list"></div>
+  <div class="stats">
+    <div>🛍 <b id="totalOrders">0</b><span>Total Orders</span></div>
+    <div>✅ <b id="deliveredOrders">0</b><span>Delivered</span></div>
+    <div>🚚 <b id="pendingOrders">0</b><span>Pending</span></div>
+    <div>₹ <b id="totalSpent">0</b><span>Total Spent</span></div>
+  </div>
+
+  <div id="myOrdersList"></div>
 </section>
 
 <script type="module" src="myorders.js"></script>

@@ -1,49 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Orders - Admin</title>
-
-<link rel="stylesheet" href="orders.css">
-
+  <meta charset="UTF-8">
+  <title>Orders - Admin</title>
+  <link rel="stylesheet" href="orders.css">
 </head>
 <body>
 
-<header>
-
-<h1>Customer Orders</h1>
-
-<div>
-<a href="admin.html">Dashboard</a>
-<a href="index.html">Website</a>
-</div>
-
+<header class="admin-header">
+  <h1>Customer Orders</h1>
+  <div>
+    <a href="admin.html">Dashboard</a>
+    <a href="index.html">Website</a>
+  </div>
 </header>
 
-<div class="container">
+<section class="orders-page">
 
-<table>
+  <div class="order-stats">
+    <div class="stat-card">
+      <p>Total Orders</p>
+      <h2 id="totalOrders">0</h2>
+    </div>
 
-<thead>
+    <div class="stat-card">
+      <p>Accepted</p>
+      <h2 id="acceptedOrders">0</h2>
+    </div>
 
-<tr>
-<th>Customer</th>
-<th>Phone</th>
-<th>Total</th>
-<th>Status</th>
-<th>Date</th>
-<th>Actions</th>
-</tr>
+    <div class="stat-card">
+      <p>Delivered</p>
+      <h2 id="deliveredOrders">0</h2>
+    </div>
 
-</thead>
+    <div class="stat-card">
+      <p>Total Revenue</p>
+      <h2 id="totalRevenue">₹0</h2>
+    </div>
+  </div>
 
-<tbody id="ordersList">
+  <div class="toolbar">
+    <input type="text" id="orderSearch" placeholder="Search customer, phone, product...">
 
-</tbody>
+    <select id="statusFilter">
+      <option value="all">All Orders</option>
+      <option value="Pending">Pending</option>
+      <option value="Accepted">Accepted</option>
+      <option value="Delivered">Delivered</option>
+    </select>
+  </div>
 
-</table>
+  <div class="orders-table">
+    <table>
+      <thead>
+        <tr>
+          <th>Customer</th>
+          <th>Phone</th>
+          <th>Products</th>
+          <th>Address</th>
+          <th>Total</th>
+          <th>Status</th>
+          <th>Date</th>
+          <th>Action</th>
+        </tr>
+      </thead>
 
-</div>
+      <tbody id="ordersList"></tbody>
+    </table>
+  </div>
+
+</section>
 
 <script type="module" src="orders.js"></script>
 

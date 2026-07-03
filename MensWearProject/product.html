@@ -1,49 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Details</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="product.css">
 </head>
 <body>
 
-<header class="navbar">
-    <h1>MEN'S WEAR</h1>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cart.html">Cart</a>
-        <a href="myorders.html">My Orders</a>
-    </nav>
+<header class="header">
+  <h1>MEN'S <span>WEAR</span></h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+    <a href="myorders.html">My Orders</a>
+  </nav>
 </header>
 
-<div class="product-details">
+<section class="product-page">
+  <div class="image-box">
+    <img id="productImage" src="" alt="">
+  </div>
 
-    <img id="productImage">
+  <div class="details-box">
+    <p class="tag">Premium Collection</p>
+    <h2 id="productName"></h2>
+    <h3 id="productPrice"></h3>
+    <p id="productStock"></p>
 
-    <div>
+    <p class="desc">
+      Premium quality men's fashion with comfortable fabric, stylish design,
+      and perfect fitting for daily wear.
+    </p>
 
-        <h2 id="productName"></h2>
-
-        <h3 id="productPrice"></h3>
-
-        <p>
-            Premium quality men's fashion with comfortable fabric,
-            stylish design, and perfect fitting.
-        </p>
-
-        <button id="addCartBtn">
-            Add To Cart
-        </button>
-
-        <button id="buyBtn">
-            Buy Now
-        </button>
-
+    <div class="info">
+      <span>🚚 Free Delivery</span>
+      <span>🔁 7 Days Return</span>
+      <span>🔐 Secure Payment</span>
     </div>
 
-</div>
+    <div class="actions">
+      <button id="addCartBtn">Add To Cart</button>
+      <button id="buyNowBtn">Buy Now</button>
+    </div>
+  </div>
+</section>
 
 <script type="module" src="product.js"></script>
 
